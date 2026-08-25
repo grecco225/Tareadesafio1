@@ -1,0 +1,20 @@
+{
+  "tfidf_n": 5000,
+  "stylo_names": [
+    "avg_sentence_len",
+    "std_sentence_len",
+    "avg_word_len",
+    "vocab_richness_ttr",
+    "function_word_freq",
+    "em_dash_per_1000w",
+    "semicolon_per_1000w",
+    "colon_per_1000w",
+    "exclamation_per_1000w",
+    "question_per_1000w",
+    "quote_per_1000w",
+    "long_word_ratio",
+    "n_words",
+    "n_sentences",
+    "words_per_sentence_cv"
+  ]
+}
